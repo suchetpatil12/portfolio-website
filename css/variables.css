@@ -1,0 +1,25 @@
+:root {
+
+    --primary-color: #6366f1;
+
+    --secondary-color: #0f172a;
+
+    --background-color: #020617;
+
+    --card-color: #1e293b;
+
+    --text-color: #f8fafc;
+
+    --accent-color: #38bdf8;
+
+    --transition-speed: 0.3s;
+
+    --border-radius: 16px;
+
+    --main-font: "Poppins", sans-serif;
+
+    --heading-font: "Instrument Serif", serif;
+
+    --special-font: "Playwrite GB S", cursive;
+
+}
